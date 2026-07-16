@@ -1,0 +1,99 @@
+body 
+{
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: bisque;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container 
+{
+    width: 350px;
+    height: 500px;
+    background: #222;
+    padding: 15px;
+    border-radius: 10px;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: 80px 60px repeat(4, 1fr);
+    gap: 10px;
+}
+
+#screen 
+{
+    font-family: "Press Start 2P", monospace;
+    grid-column: 1 / 5;
+
+    border-radius: 8px;
+
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+
+    padding-right: 15px;
+    font-size: 20px;
+
+    background-color: #b8c9a3;
+    color: #1d2b1f;
+}
+
+#operations 
+{
+    grid-column: 1 / 5;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+#numbers 
+{
+    grid-column: 1 / 4;
+    grid-row: 3 / 7;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+}
+
+.numberZero 
+{
+    grid-column: 2;
+}
+
+#equal 
+{
+    grid-column: 4;
+    grid-row: 3 / 7;
+}
+
+.buttonEqual 
+{
+    width: 100%;
+    height: 100%;
+}
+
+button 
+{
+    width: 100%;
+    height: 100%;
+    font-size: 24px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover 
+{
+    background-color: #374151;
+    transform: translateY(-2px);
+}
+
+button:active 
+{
+    transform: translateY(0);
+}
